@@ -102,11 +102,15 @@ function estimateTextWidth(text, px) {
   let w = 0;
   for (const ch of Array.from(text)) {
     const code = ch.codePointAt(0);
-    if (code > 0x1d400) w += px * 0.64; // math bold/styled chars
+    if ("⋆｡˚°·•".includes(ch)) w += px * 0.42;
     else if (ch === " ") w += px * 0.30;
-    else if ("iIl1.,:;|!".includes(ch)) w += px * 0.32;
-    else if ("mwMW@".includes(ch)) w += px * 0.85;
-    else w += px * 0.58;
+    else if (code >= 0x1d400 && code <= 0x1d7ff) {
+      if ("𝗜𝗶𝗹𝗷𝗿𝘁𝗳".includes(ch)) w += px * 0.38;
+      else if ("𝗠𝗪𝗺𝘄".includes(ch)) w += px * 0.84;
+      else w += px * 0.58;
+    } else if ("iIl1.,:;|!rtfj".includes(ch)) w += px * 0.34;
+    else if ("mwMW@".includes(ch)) w += px * 0.84;
+    else w += px * 0.56;
   }
   return w;
 }
@@ -197,13 +201,13 @@ module.exports = async function handler(req, res) {
   const displayName = truncate(user.global_name || user.username, 24);
   const username = truncate(user.username, 28);
   const nameWidth = estimateTextWidth(displayName, 15.5);
-  const tagX = Math.min(342, Math.round(92 + nameWidth + 10));
+  const tagX = Math.min(346, Math.round(92 + nameWidth + 8));
 
   const tagBlock = guildTag
     ? `<g transform="translate(${tagX}, 26)">
-        <rect x="0" y="0" width="${Math.round(estimateTextWidth(guildTag, 11) + (guildBadgeUri ? 26 : 14))}" height="20" rx="5" fill="#1b1e29" stroke="#2c3042" stroke-width="1"/>
-        ${guildBadgeUri ? `<image href="${guildBadgeUri}" x="5" y="3.5" width="13" height="13"/>` : ""}
-        <text x="${guildBadgeUri ? 21 : 7}" y="13.8" class="sans tag-text">${esc(guildTag)}</text>
+        <rect x="0" y="0" width="${Math.round(estimateTextWidth(guildTag, 11) + (guildBadgeUri ? 24 : 12))}" height="19" rx="5" fill="#1b1e29" stroke="#2c3042" stroke-width="1"/>
+        ${guildBadgeUri ? `<image href="${guildBadgeUri}" x="5" y="3" width="13" height="13"/>` : ""}
+        <text x="${guildBadgeUri ? 20 : 6}" y="13.4" class="sans tag-text">${esc(guildTag)}</text>
       </g>`
     : "";
 
