@@ -212,11 +212,32 @@ module.exports = async function handler(req, res) {
     : "";
 
   let customStatusBlock = "";
-  if (customStatus && (customStatus.state || emojiUri)) {
-    const statusText = truncate(customStatus.state || "", 34);
+  const actInlineText = primaryAct ? truncate(primaryAct.details || primaryAct.name || "", 31) : "";
+  const customText = customStatus ? truncate(customStatus.state || "", 20) : "";
+
+  if (actInlineText && (customText || emojiUri)) {
+    const monitorIcon = `<g transform="translate(0, 2.5)" fill="#23a55a"><rect x="0" y="0" width="13" height="9" rx="1.8"/><rect x="3.5" y="10.2" width="6" height="1.5" rx="0.75"/></g>`;
+    const actW = Math.round(estimateTextWidth(actInlineText, 11.5));
+    const dotX = Math.min(238, 17 + actW + 6);
+    const emojiX = dotX + 10;
+    const textX = emojiUri ? emojiX + 18 : emojiX;
+    customStatusBlock = `<g transform="translate(92, 65)">
+      ${monitorIcon}
+      <text x="17" y="11.2" class="sans status-inline">${esc(actInlineText)}</text>
+      <text x="${dotX}" y="11.2" class="sans status-dot">·</text>
+      ${emojiUri ? `<image href="${emojiUri}" x="${emojiX}" y="0.5" width="14" height="14"/>` : ""}
+      <text x="${textX}" y="11.2" class="sans status-inline">${esc(customText)}</text>
+    </g>`;
+  } else if (customStatus && (customText || emojiUri)) {
     customStatusBlock = `<g transform="translate(92, 65)">
       ${emojiUri ? `<image href="${emojiUri}" x="0" y="0" width="15" height="15"/>` : ""}
-      <text x="${emojiUri ? 20 : 0}" y="11.5" class="sans status-text">${esc(statusText)}</text>
+      <text x="${emojiUri ? 20 : 0}" y="11.5" class="sans status-text">${esc(customText)}</text>
+    </g>`;
+  } else if (actInlineText) {
+    const monitorIcon = `<g transform="translate(0, 2.5)" fill="#23a55a"><rect x="0" y="0" width="13" height="9" rx="1.8"/><rect x="3.5" y="10.2" width="6" height="1.5" rx="0.75"/></g>`;
+    customStatusBlock = `<g transform="translate(92, 65)">
+      ${monitorIcon}
+      <text x="17" y="11.2" class="sans status-inline">${esc(actInlineText)}</text>
     </g>`;
   }
 
@@ -281,6 +302,8 @@ module.exports = async function handler(req, res) {
       .handle { font-size: 12px; font-weight: 400; fill: #949ba4; }
       .tag-text { font-size: 11px; font-weight: 600; fill: #e6eded; }
       .status-text { font-size: 12.5px; font-weight: 400; fill: #d8e1e0; }
+      .status-inline { font-size: 11.5px; font-weight: 400; fill: #b5bac1; }
+      .status-dot { font-size: 12px; font-weight: 700; fill: #80848e; }
       .act-header { font-size: 11.5px; font-weight: 600; letter-spacing: 0.01em; }
       .act-title { font-size: 13.5px; font-weight: 700; fill: #f1f5f5; }
       .act-sub { font-size: 12.5px; font-weight: 500; fill: #c9d1d9; }
