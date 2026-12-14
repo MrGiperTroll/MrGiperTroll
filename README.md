@@ -1,5 +1,5 @@
 <p>
-  <img src="assets/profile.svg" width="55%" align="middle" alt="MrGiperTroll — Windows apps and cool tools."/><a href="https://discord.com/users/1541513974862975066"><img src="https://lanyard.cnrad.dev/api/1541513974862975066?bg=0d1117&borderRadius=12px&hideDiscrim=true&showDisplayName=true&idleMessage=chilling" width="44%" align="middle" alt="Discord Presence"/></a>
+  <img src="assets/profile.svg" width="54%" align="middle" alt="MrGiperTroll — Windows apps and cool tools."/><a href="https://discord.com/users/1110521172640157777"><img src="https://lanyard.cnrad.dev/api/1110521172640157777?theme=dark&bg=0d1117&borderRadius=12px&hideDiscrim=true&showDisplayName=true&idleMessage=chilling" width="45.5%" align="middle" alt="Discord Presence"/></a>
 </p>
 
 <p>
