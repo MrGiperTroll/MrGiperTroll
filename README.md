@@ -1,29 +1,8 @@
-### MrGiperTroll
+![Profile](https://widget.autistic.moe/profile?user=MrGiperTroll&discord=1541513974862975066&name=MrGiperTroll&handle=%40MrGiperTroll&location=BugFactory+LLC&bio=Windows+apps+and+cool+tools.&accent=%238B5CF6&bg=transparent)
 
-Windows apps and cool tools.  
-[Discord](https://discord.com/users/1541513974862975066) · [Zenith Launcher](https://github.com/MrGiperTroll/Zenith-Launcher)
+![Stack & Contributions](https://widget.autistic.moe/stack?user=MrGiperTroll&stack=C%23%2C.NET%2CAvalonia%2CJavaScript%2CGit%2CGitHub%2CVS+Code%2CWindows&stackColors=false&accent=%238B5CF6&bg=transparent)
 
----
-
-#### Stack
-
-<p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,visualstudio,vscode,js,git,github,windows&theme=dark" height="42" alt="C#, .NET, Visual Studio, VS Code, JavaScript, Git, GitHub, Windows"/>
-</p>
-
-#### Projects
-
-<p>
-  <a href="https://github.com/MrGiperTroll/Zenith-Launcher"><img src="https://github-readme-stats.vercel.app/api/pin/?username=MrGiperTroll&repo=Zenith-Launcher&bg_color=16171F&border_color=2C2F3E&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9" alt="Zenith Launcher"/></a>
-</p>
-
-#### Stats
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=MrGiperTroll&show_icons=true&bg_color=16171F&border_color=2C2F3E&title_color=8B5CF6&icon_color=8B5CF6&text_color=C9D1D9" alt="GitHub Stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MrGiperTroll&layout=compact&bg_color=16171F&border_color=2C2F3E&title_color=8B5CF6&text_color=C9D1D9" alt="Top Languages"/>
-</p>
-
-<p>
-  <img height="165" src="https://streak-stats.demolab.com?user=MrGiperTroll&background=16171F&border=2C2F3E&ring=8B5CF6&fire=8B5CF6&currStreakLabel=8B5CF6&sideLabels=9CA3AF&currStreakNum=F3F4F6&sideNums=F3F4F6&dates=71768A" alt="GitHub Streak"/>
+<p align="center">
+  <a href="https://github.com/MrGiperTroll/Zenith-Launcher"><img src="https://img.shields.io/badge/Zenith_Launcher-main_project-16171A?style=flat-square&labelColor=8B5CF6" alt="Zenith Launcher"/></a>
+  <a href="https://discord.com/users/1541513974862975066"><img src="https://img.shields.io/badge/Discord-MrGiperTroll-16171A?style=flat-square&logo=discord&logoColor=white&labelColor=2C2F3E" alt="Discord"/></a>
 </p>
