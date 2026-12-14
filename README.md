@@ -1,6 +1,5 @@
 <p>
-  <a href="https://github.com/MrGiperTroll/Zenith-Launcher"><img src="assets/profile-card.svg" width="50.5%" alt="MrGiperTroll — Windows apps and cool tools."/></a>
-  <a href="https://discord.com/users/1541513974862975066"><img src="assets/discord-card.svg" width="48.5%" alt="Discord — MrGiperTroll"/></a>
+  <img src="assets/profile.svg" width="55%" align="middle" alt="MrGiperTroll — Windows apps and cool tools."/><a href="https://discord.com/users/1541513974862975066"><img src="https://lanyard.cnrad.dev/api/1541513974862975066?bg=0d1117&borderRadius=12px&hideDiscrim=true&showDisplayName=true&idleMessage=chilling" width="44%" align="middle" alt="Discord Presence"/></a>
 </p>
 
 <p>

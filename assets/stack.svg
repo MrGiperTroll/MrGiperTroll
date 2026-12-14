@@ -1,18 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="42" viewBox="0 0 880 42" fill="none" role="img" aria-label="C#, .NET, Avalonia, JavaScript, Git, GitHub, VS Code, Windows">
-  <rect x="0.75" y="0.75" width="99.75" height="40.5" rx="8" fill="#16171A" stroke="#2C2F3E" stroke-width="1.5"/>
-  <text x="50.62" y="25.5" text-anchor="middle" fill="#C9D1D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" font-weight="500">C#</text>
-  <rect x="112" y="0.75" width="99.75" height="40.5" rx="8" fill="#16171A" stroke="#2C2F3E" stroke-width="1.5"/>
-  <text x="161.88" y="25.5" text-anchor="middle" fill="#C9D1D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" font-weight="500">.NET</text>
-  <rect x="223.25" y="0.75" width="99.75" height="40.5" rx="8" fill="#16171A" stroke="#2C2F3E" stroke-width="1.5"/>
-  <text x="273.12" y="25.5" text-anchor="middle" fill="#C9D1D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" font-weight="500">Avalonia</text>
-  <rect x="334.5" y="0.75" width="99.75" height="40.5" rx="8" fill="#16171A" stroke="#2C2F3E" stroke-width="1.5"/>
-  <text x="384.38" y="25.5" text-anchor="middle" fill="#C9D1D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" font-weight="500">JavaScript</text>
-  <rect x="445.75" y="0.75" width="99.75" height="40.5" rx="8" fill="#16171A" stroke="#2C2F3E" stroke-width="1.5"/>
-  <text x="495.62" y="25.5" text-anchor="middle" fill="#C9D1D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" font-weight="500">Git</text>
-  <rect x="557" y="0.75" width="99.75" height="40.5" rx="8" fill="#16171A" stroke="#2C2F3E" stroke-width="1.5"/>
-  <text x="606.88" y="25.5" text-anchor="middle" fill="#C9D1D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" font-weight="500">GitHub</text>
-  <rect x="668.25" y="0.75" width="99.75" height="40.5" rx="8" fill="#16171A" stroke="#2C2F3E" stroke-width="1.5"/>
-  <text x="718.12" y="25.5" text-anchor="middle" fill="#C9D1D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" font-weight="500">VS Code</text>
-  <rect x="779.5" y="0.75" width="99.75" height="40.5" rx="8" fill="#16171A" stroke="#2C2F3E" stroke-width="1.5"/>
-  <text x="829.38" y="25.5" text-anchor="middle" fill="#C9D1D9" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif" font-size="13" font-weight="500">Windows</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="44" viewBox="0 0 880 44" fill="none" role="img" aria-label="C#, .NET, Avalonia, JavaScript, Git, GitHub, VS Code, Windows">
+  <defs>
+    <style>
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      .chip-text { font-size: 12.5px; font-weight: 600; fill: #e6eded; }
+    </style>
+  </defs>
+
+  <!-- C# -->
+  <rect x="20" y="8" width="76" height="28" rx="8" fill="#13161f" stroke="#272243" />
+  <svg x="34" y="15.5" width="13" height="13" viewBox="0 0 24 24" fill="#e6eded"><path d="M14.22.088v5.96l-3.742.502v3.523l3.743-.5v3.573l3.492-.468V9.105L24 8.263l-.463-3.46l-5.824.779V.088zM6.288 1.144v5.962L0 7.948l.463 3.462l5.852-.784l3.464-.464V1.146zm3.52 9.719l-3.492.467v3.578l-6.183.828l.463 3.46l5.824-.779v5.495h3.492V17.95l3.611-.484v-3.523l-3.715.497zm13.73 1.74l-5.824.779l-3.492.467v9.018h3.492v-5.962l6.287-.84Z"/></svg>
+  <text x="53" y="22" dominant-baseline="central" class="sans chip-text">C#</text>
+
+  <!-- .NET -->
+  <rect x="108" y="8" width="78" height="28" rx="8" fill="#13161f" stroke="#272243" />
+  <text x="147" y="22" dominant-baseline="central" text-anchor="middle" class="sans chip-text">.NET</text>
+
+  <!-- Avalonia -->
+  <rect x="198" y="8" width="98" height="28" rx="8" fill="#13161f" stroke="#272243" />
+  <text x="247" y="22" dominant-baseline="central" text-anchor="middle" class="sans chip-text">Avalonia</text>
+
+  <!-- JavaScript -->
+  <rect x="308" y="8" width="122" height="28" rx="8" fill="#13161f" stroke="#272243" />
+  <svg x="321" y="15.5" width="13" height="13" viewBox="0 0 24 24" fill="#e6eded"><path d="M0 0h24v24H0zm22.034 18.276c-.175-1.095-.888-2.015-3.003-2.873c-.736-.345-1.554-.585-1.797-1.14c-.091-.33-.105-.51-.046-.705c.15-.646.915-.84 1.515-.66c.39.12.75.42.976.9c1.034-.676 1.034-.676 1.755-1.125c-.27-.42-.404-.601-.586-.78c-.63-.705-1.469-1.065-2.834-1.034l-.705.089c-.676.165-1.32.525-1.71 1.005c-1.14 1.291-.811 3.541.569 4.471c1.365 1.02 3.361 1.244 3.616 2.205c.24 1.17-.87 1.545-1.966 1.41c-.811-.18-1.26-.586-1.755-1.336l-1.83 1.051c.21.48.45.689.81 1.109c1.74 1.756 6.09 1.666 6.871-1.004c.029-.09.24-.705.074-1.65zm-8.983-7.245h-2.248c0 1.938-.009 3.864-.009 5.805c0 1.232.063 2.363-.138 2.711c-.33.689-1.18.601-1.566.48c-.396-.196-.597-.466-.83-.855c-.063-.105-.11-.196-.127-.196l-1.825 1.125c.305.63.75 1.172 1.324 1.517c.855.51 2.004.675 3.207.405c.783-.226 1.458-.691 1.811-1.411c.51-.93.402-2.07.397-3.346c.012-2.054 0-4.109 0-6.179z"/></svg>
+  <text x="340" y="22" dominant-baseline="central" class="sans chip-text">JavaScript</text>
+
+  <!-- Git -->
+  <rect x="442" y="8" width="76" height="28" rx="8" fill="#13161f" stroke="#272243" />
+  <svg x="456" y="15.5" width="13" height="13" viewBox="0 0 24 24" fill="#e6eded"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19l2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63L10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z"/></svg>
+  <text x="475" y="22" dominant-baseline="central" class="sans chip-text">Git</text>
+
+  <!-- GitHub -->
+  <rect x="530" y="8" width="96" height="28" rx="8" fill="#13161f" stroke="#272243" />
+  <svg x="543" y="15.5" width="13" height="13" viewBox="0 0 24 24" fill="#e6eded"><path d="M12 .297c-6.63 0-12 5.373-12 12c0 5.303 3.438 9.8 8.205 11.385c.6.113.82-.258.82-.577c0-.285-.01-1.04-.015-2.04c-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729c1.205.084 1.838 1.236 1.838 1.236c1.07 1.835 2.809 1.305 3.495.998c.108-.776.417-1.305.76-1.605c-2.665-.3-5.466-1.332-5.466-5.93c0-1.31.465-2.38 1.235-3.22c-.135-.303-.54-1.523.105-3.176c0 0 1.005-.322 3.3 1.23c.96-.267 1.98-.399 3-.405c1.02.006 2.04.138 3 .405c2.28-1.552 3.285-1.23 3.285-1.23c.645 1.653.24 2.873.12 3.176c.765.84 1.23 1.91 1.23 3.22c0 4.61-2.805 5.625-5.475 5.92c.42.36.81 1.096.81 2.22c0 1.606-.015 2.896-.015 3.286c0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg>
+  <text x="562" y="22" dominant-baseline="central" class="sans chip-text">GitHub</text>
+
+  <!-- VS Code -->
+  <rect x="638" y="8" width="104" height="28" rx="8" fill="#13161f" stroke="#272243" />
+  <svg x="651" y="15.5" width="13" height="13" viewBox="0 0 24 24" fill="#e6eded"><path d="M23.15 2.587L18.21.21a1.49 1.49 0 0 0-1.705.29l-9.46 8.63l-4.12-3.128a1 1 0 0 0-1.276.057L.327 7.261A1 1 0 0 0 .326 8.74L3.899 12L.326 15.26a1 1 0 0 0 .001 1.479L1.65 17.94a1 1 0 0 0 1.276.057l4.12-3.128l9.46 8.63a1.49 1.49 0 0 0 1.704.29l4.942-2.377A1.5 1.5 0 0 0 24 20.06V3.939a1.5 1.5 0 0 0-.85-1.352m-5.146 14.861L10.826 12l7.178-5.448z"/></svg>
+  <text x="670" y="22" dominant-baseline="central" class="sans chip-text">VS Code</text>
+
+  <!-- Windows -->
+  <rect x="754" y="8" width="106" height="28" rx="8" fill="#13161f" stroke="#272243" />
+  <svg x="767" y="15.5" width="13" height="13" viewBox="0 0 24 24" fill="#e6eded"><path d="M0 3.449L9.75 2.1v9.451H0m10.949-9.602L24 0v11.4H10.949M0 12.6h9.75v9.451L0 20.699M10.949 12.6H24V24l-12.9-1.801"/></svg>
+  <text x="786" y="22" dominant-baseline="central" class="sans chip-text">Windows</text>
 </svg>
