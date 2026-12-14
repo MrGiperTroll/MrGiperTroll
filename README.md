@@ -1,6 +1,6 @@
 ### MrGiperTroll
 
-Windows desktop apps and Minecraft tooling (`C#`, `.NET`, `Avalonia`).  
+Windows apps and cool tools (`C#`, `.NET`, `Avalonia`).  
 [Discord](https://discord.com/users/1541513974862975066) · [Zenith Launcher](https://github.com/MrGiperTroll/Zenith-Launcher)
 
 ---
