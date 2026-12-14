@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 156" width="840" height="156" role="img" aria-label="MrGiperTroll — BugFactory LLC">
+  <rect x="0.75" y="0.75" width="838.5" height="154.5" rx="12" fill="#16171F" stroke="#2C2F3E" stroke-width="1.5"/>
+  <text x="36" y="42" fill="#71768A" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="500">BugFactory LLC · night shift</text>
+  <text x="36" y="88" fill="#F3F4F6" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.5">MrGiperTroll</text>
+  <text x="36" y="120" fill="#9CA3AF" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">shipping bugs at 2 AM and occasionally fixing them</text>
+  <circle cx="578" cy="40" r="4" fill="#8B5CF6"/>
+  <text x="590" y="44" fill="#71768A" font-family="ui-monospace, SFMono-Regular, 'Cascadia Code', Consolas, monospace" font-size="12" font-weight="500">probably breaking something</text>
+</svg>
